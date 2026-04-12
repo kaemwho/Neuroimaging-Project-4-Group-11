@@ -1,5 +1,6 @@
 # Neuroimaging-Project-4-Group-11
 Spatial mapping of BOLD changes associated with EEG band power fluctuations: simultaneous EEG-fMRI
+
 Group 11 : João Barreiro - ist1116485, Ivan Carvalho - ist1112263, Josephine Johnsen - ist1119282, Meline Karaoglanyan - ist1119270, Danai Proot - ist1116502
 
 # Abstract 
