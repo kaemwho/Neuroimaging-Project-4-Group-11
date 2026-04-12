@@ -11,6 +11,8 @@ The workflow involved fMRI processing including motion correction, slice-timing 
 
 # Bibliography
 Abreu, R., Leal, A., & Figueiredo, P. (2018). Eeg-informed fmri : A review of data analysis methods. Frontiers in Human Neuroscience, 12. https://doi.org/10.3389/fnhum.2018.00029
+
 Gonçalves, S. I., de Munck, J. C., Pouwels, P. J. W., Schoonhoven, R., Kuijer, J. P. A., Maurits, N. M., Hoogduin, J. M., Van Someren, E. J. W., Heethaar, R. M., & Lopes da Silva, F. H. (2006). Correlating the alpha rhythm to BOLD using simultaneous EEG/fMRI : Inter-subject variability. NeuroImage, 30(1), 203‑213. https://doi.org/10.1016/j.neuroimage.2005.09.062
+
 Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7(1), 173. https://doi.org/10.1038/s41597-020-0498-3 
 
